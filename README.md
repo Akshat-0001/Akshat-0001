@@ -4,7 +4,7 @@ Software Developer at Mochan Labs. I build full-stack apps and agentic AI with L
 
 **[Portfolio](https://akshat-shukla-folio.vercel.app)** · [LinkedIn](https://linkedin.com/in/akshat0603) · [Email](mailto:com.akshat.dev@gmail.com)
 
-[![My portfolio: a macOS desktop on laptops and an iPhone on mobile](https://raw.githubusercontent.com/Akshat-0001/portfolio/main/docs/demo.gif)](https://akshat-shukla-folio.vercel.app)
+[![My portfolio: a macOS desktop on laptops and an iPhone on mobile](https://raw.githubusercontent.com/Akshat-0001/portfolio/main/docs/walkthrough.gif)](https://akshat-shukla-folio.vercel.app)
 
 ## Projects
 
