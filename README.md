@@ -42,6 +42,13 @@ Software Developer at Mochan Labs. I build full-stack apps and agentic AI with L
 
 <br/>
 
+<!-- Animated Snake -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshat-0001/Akshat-0001/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akshat-0001/Akshat-0001/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Akshat-0001/Akshat-0001/output/github-contribution-grid-snake.svg">
+</picture>
+
 ## 🚀 What I've Built
 
 | Project | What it is | Built with |
